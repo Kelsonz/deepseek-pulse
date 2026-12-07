@@ -1,0 +1,38 @@
+DeepSeek Pulse — macOS 安装说明
+
+系统要求
+--------
+- macOS 14 或更高
+- Universal 构建：Apple Silicon（M 系列）和 Intel Mac 都可运行
+- 需要本机安装并登录 DeepSeek Harness（DSH）
+  应用只读取本机 ~/.dsh/.credentials.yaml 的 DeepSeek 登录令牌，
+  不会上传或另存令牌。
+
+安装
+----
+1. 将“DeepSeek Pulse.app”拖到“应用程序”文件夹。
+2. 第一次打开：在 Finder 中右键 App →“打开”→“打开”。
+3. 如果提示“无法验证开发者”：
+   打开 系统设置 → 隐私与安全性，在底部点击“仍要打开”。
+4. 如果提示“已损坏，无法打开”，在终端执行：
+
+   xattr -dr com.apple.quarantine "/Applications/DeepSeek Pulse.app"
+
+   然后再打开。此命令只是移除下载隔离标记，不会关闭系统安全策略。
+
+使用
+----
+- 启动后桌面右上角出现缩略窗；菜单栏出现波浪图标。
+- 左键点击菜单栏图标：打开详情；再点一次关闭。
+- 右键或 Control+左键点击菜单栏图标：打开菜单（刷新、外观、设置、退出）。
+- 点击桌面其他位置或按 Esc：关闭详情。
+- 按住缩略窗拖动：调整位置，位置会记住。
+- 如果没有数据：确认本机 DSH 已登录 DeepSeek 账号，再点刷新。
+
+签名说明
+--------
+当前安装包使用 ad-hoc 签名，未使用 Apple Developer ID 公证，
+因此首次启动会出现 Gatekeeper 提示。这是签名/公证限制，不是安装包损坏。
+如需完全无提示分发，需要 Apple Developer ID 证书并完成 notarization。
+
+DeepSeek Pulse · 桔梗克拉 with DeepSeek

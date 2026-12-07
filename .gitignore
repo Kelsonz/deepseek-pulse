@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+
+# Local build output and release artifacts
+build/
+dist/
+*.dmg
+*.zip
+
+# Local development / handoff artifacts
+.idea/
+.handoff/
+.new.*/
+research/
+publish/
+share/
+assets-view/
+harness-plugin/
+docs/
+screenshots/archive/
+
+# Logs and temporary files
+*.log
+*.pid
