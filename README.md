@@ -24,7 +24,7 @@
 
 ## 下载与安装
 
-- 从 [Releases](https://github.com/Kelsonz/deepseek-pulse/releases/latest) 下载 `DeepSeek Pulse-<version>-universal.dmg`。
+- 从 [Releases](https://github.com/Kelsonz/deepseek-pulse/releases/latest) 下载 `DeepSeek.Pulse-<version>-universal.dmg`（GitHub 会把文件名中的空格显示为点）。
 - 支持 **macOS 14 或更高**，Universal 构建同时支持 Apple Silicon 与 Intel Mac。
 - 需要本机安装并登录 **DeepSeek Harness**；应用复用本机 DSH 的 DeepSeek 账号授权，不需要填写 API Key。
 - 首次打开若遇到 Gatekeeper 提示：在 Finder 中右键 App →「打开」；如果提示「已损坏」，执行
