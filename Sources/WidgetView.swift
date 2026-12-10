@@ -371,7 +371,7 @@ private struct CompactView: View {
         let statusColor = state.period == .peak ? PulseTheme.orange : PulseTheme.green
 
         return VStack(alignment: .leading, spacing: 4) {
-            HStack(alignment: .firstTextBaseline, spacing: 0) {
+            HStack(alignment: .center, spacing: 0) {
                 Text("今日")
                     .font(.system(size: 8.2, weight: .medium))
                     .foregroundStyle(PulseTheme.textSecondary)
@@ -397,7 +397,7 @@ private struct CompactView: View {
                 .padding(.leading, 6)
             }
 
-            HStack(alignment: .firstTextBaseline, spacing: 0) {
+            HStack(alignment: .center, spacing: 0) {
                 Text("余额")
                     .font(.system(size: 8.2, weight: .medium))
                     .foregroundStyle(PulseTheme.textSecondary)
@@ -1679,7 +1679,7 @@ private struct SettingsView: View {
                             .font(.system(size: 10, weight: .medium))
                             .foregroundStyle(PulseTheme.textPrimary)
                         Spacer()
-                        Text("1.9.0")
+                        Text("1.9.1")
                             .font(.system(size: 9, design: .rounded))
                             .foregroundStyle(PulseTheme.textTertiary)
                     }

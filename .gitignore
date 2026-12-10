@@ -23,5 +23,6 @@ docs/
 screenshots/archive/
 
 # Logs and temporary files
+debug/
 *.log
 *.pid

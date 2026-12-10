@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.1 — 2026-12-10
+
+### Fixed
+
+- Minimal mode: Today amount and Today token were vertically offset because the framed amount lost its text baseline. Both rows now use center alignment so the two values sit on the same line.
+
 ## 1.9.0 — 2026-12-07
 
 First public release of the native macOS app.
